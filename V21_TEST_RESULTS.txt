@@ -1,0 +1,21 @@
+SafeHer Ride V21 — local mobile number consistency
+Mocked Chromium DOM checks; no real calls, WhatsApp messages, live deployment or full account/payment regression tested.
+PASS | index.html: no page horizontal overflow at 7 widths
+PASS | passenger-login.html: no page horizontal overflow at 7 widths
+PASS | driver-login.html: no page horizontal overflow at 7 widths
+PASS | admin-login.html: no page horizontal overflow at 7 widths
+PASS | tracking-login.html: no page horizontal overflow at 7 widths
+PASS | passenger dashboard: no page horizontal overflow at 7 widths
+PASS | passenger mobile menu opens and closes
+PASS | driver dashboard: no page horizontal overflow at 7 widths
+PASS | driver mobile menu opens and closes
+PASS | admin dashboard: no page horizontal overflow at 7 widths
+PASS | admin mobile menu opens and closes
+PASS | tracking dashboard: no page horizontal overflow at 7 widths
+PASS | tracking mobile menu opens and closes
+PASS | Direct rescue and police links; safe intercepted click and fallback feedback
+PASS | Trusted contact shows exactly 11 digits; international dial link preserved
+PASS | Emergency keyboard close
+PASS | Local 11 digits valid; 10/12 digits rejected; international pasted value normalized
+Page errors: []
+PASS | All JavaScript files syntax checked

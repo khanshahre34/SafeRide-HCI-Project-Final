@@ -1,0 +1,20 @@
+SafeHer Ride V20 — local Chromium checks
+PASS | index.html: no page horizontal overflow at 7 widths
+PASS | passenger-login.html: no page horizontal overflow at 7 widths
+PASS | driver-login.html: no page horizontal overflow at 7 widths
+PASS | admin-login.html: no page horizontal overflow at 7 widths
+PASS | tracking-login.html: no page horizontal overflow at 7 widths
+PASS | passenger dashboard: no page horizontal overflow at 7 widths
+PASS | passenger mobile menu opens and closes
+PASS | driver dashboard: no page horizontal overflow at 7 widths
+PASS | driver mobile menu opens and closes
+PASS | admin dashboard: no page horizontal overflow at 7 widths
+PASS | admin mobile menu opens and closes
+PASS | tracking dashboard: no page horizontal overflow at 7 widths
+PASS | tracking mobile menu opens and closes
+PASS | Direct rescue and police links; safe intercepted click and fallback feedback
+PASS | Trusted contact normalized direct dial link
+PASS | Emergency keyboard close
+Page errors: []
+Scope: five public/login static screens and four initial portal dashboards with mocked local/session storage and external requests blocked. 63 viewport/screen combinations. Login form interaction, every nested screen, real map, physical device dialer, WhatsApp delivery and full ride/payment regression not tested. No emergency calls placed; tel links intercepted.
+PASS | JavaScript syntax (all scripts)

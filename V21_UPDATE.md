@@ -1,0 +1,3 @@
+# V21 — Consistent local mobile-number display
+
+All editable mobile fields use the local Pakistani format 03XXXXXXXXX (11 digits). Saved contacts and trusted-contact call previews now show local numbers, rather than the 12-digit international representation. Existing valid international numbers are normalized on read. WhatsApp and telephone handoff links retain the required international representation internally. Police 15 and Rescue 1122 are unaffected. Invalid numbers are not silently truncated into a different valid recipient. Cache-busting version updated to 21. This is a local academic prototype, not a real emergency service.

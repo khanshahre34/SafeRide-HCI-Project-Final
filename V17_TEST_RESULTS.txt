@@ -1,0 +1,53 @@
+SafeHer Ride V17 — local Chromium regression and feature checks
+
+Run A: new features and ride/digital-payment regression
+PASS first-time passenger guide and unavailable trip sharing
+PASS strict Pakistani phone formats
+PASS online search interaction with mocked Photon response
+PASS female only, no automatic male fallback
+PASS explicit driver selection and read-only timeline
+PASS static trip sharing, recipient validation, copy and no PIN or recipient persistence
+PASS pickup checklist partial/save, mismatch recovery, completed status
+PASS notification read/unread, cancel clear, confirm clear without deleting trip
+PASS role-specific driver guide and controls
+PASS simulated call start, answer, end and shared chat
+PASS driver arrival, PIN rejection, correct PIN, completion
+PASS digital payment failure/retry
+PASS rating, report, receipt and return to booking
+PASS admin completed history
+PASS driver completed history
+PASS verification submission, rejection reason, resubmission and approval
+Unexpected errors: []
+
+Run B: independent cash confirmation regression
+PASS strict Pakistani phone formats
+PASS online search interaction with mocked Photon response
+PASS female only, no automatic male fallback
+PASS explicit driver selection and read-only timeline
+PASS simulated call start, answer, end and shared chat
+PASS driver arrival, PIN rejection, correct PIN, completion
+PASS cash pending, driver confirmation, duplicate prevention and payment notification
+PASS rating, report, receipt and return to booking
+PASS admin completed history
+PASS driver completed history
+PASS verification submission, rejection reason, resubmission and approval
+Unexpected errors: []
+
+Run C: V16 emergency/location regression
+driver PASS direct location access
+driver PASS police fallback, copy, device guidance
+driver PASS rescue and trusted contact validation
+driver PASS GPS denial and retry; share preview
+driver PASS targeted recipient, invalid recipient blocked, recipient chooser
+driver PASS manual fallback and message copy
+driver PASS layout, close/reopen, privacy, simulated SOS; no page errors
+passenger PASS direct location access
+passenger PASS police fallback, copy, device guidance
+passenger PASS rescue and trusted contact validation
+passenger PASS GPS denial and retry; share preview
+passenger PASS targeted recipient, invalid recipient blocked, recipient chooser
+passenger PASS manual fallback and message copy
+passenger PASS layout, close/reopen, privacy, simulated SOS; no page errors
+
+All JavaScript files: node --check passed.
+41 grouped checks passed across three runs (16 + 11 + 14; overlapping regression groups, not 41 unique functions). No unexpected page errors in these runs. The test harness uses mocked local/session storage and network, role sessions, GPS and clipboard. Actual live HTTP navigation, multi-tab/cross-device delivery, mobile dialer, WhatsApp delivery, actual GPS, signup on live website and full accessibility audit were not verified.

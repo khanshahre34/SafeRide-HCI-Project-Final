@@ -1,0 +1,18 @@
+SafeHer Ride V18 — Local technical verification
+
+PASS | 11-digit signup input, short number and invalid prefix rejected
+PASS | Two passenger and two driver signups; separate IDs; correct and incorrect passwords
+PASS | Duplicate email and same-role phone rejected
+PASS | Profile name and 11-digit number are account-specific
+PASS | Independent verification, admin directory and availability
+PASS | Passenger offers show actual registered names, cars and only approved online drivers
+PASS | Female-only filtering, correct assignment, busy driver exclusion and independent passenger bookings
+PASS | Assigned driver arrival, wrong PIN rejection and correct PIN trip start
+PASS | Trip chat scoped to assigned account
+PASS | Ride completion, 11-digit digital wallet payment and assigned-driver payment notification
+PASS | Account-specific trip history and earnings; admin aggregate view
+PASS | Trusted-contact phone format and account isolation
+PASS | JavaScript syntax checks
+
+12 grouped workflow checks passed; 0 unexpected JavaScript errors.
+Actual Chromium DOM tests with mocked storage, network, navigation and crypto bridge. Explicit storage-event simulation; actual two-tab navigation, live deployment and cross-device synchronization not verified. Not a complete regression of every earlier feature or a human usability measurement.

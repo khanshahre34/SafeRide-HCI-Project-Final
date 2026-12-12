@@ -1,0 +1,7 @@
+# SafeHer Ride V19 — Stability update
+- Booking and trip route maps now have independent tile status, a 12-second watchdog, retry and a clearly labeled offline route diagram. Map pin controls are disabled if street tiles are unavailable; address suggestions and GPS remain available. Serve via Live Server or GitHub Pages. A missing Leaflet library requires a page reload.
+- Emergency numbers remain visible on desktop with manual dialing guidance and copy support; emergency dialer links are offered on detected mobile devices, never auto-called. Trusted-contact links still depend on an installed calling handler.
+- Emergency GPS requests time out after 12 seconds even if the browser never responds, ignore late callbacks, and allow retry or manual landmark sharing. Booking GPS has a similar watchdog. WhatsApp recipient prefilling now uses the local 11-digit format.
+- Emergency modal content scrolls independently of its Close footer; toast sits above the floating SOS control. Duplicate quick notification shortcut removed; existing header notification center retained. Emergency dialog is preserved on workspace storage changes.
+- Account and payment implementation retained. No backend, emergency dispatch, actual mobile calls, cross-device tracking or delivery confirmation added.
+- See V19_TEST_RESULTS.txt. Actual URL navigation blocked by test environment. Targeted passenger DOM tests with mocked storage, browser history, geolocation and Leaflet; not complete regression or live provider verification. No emergency calls/messages sent.
